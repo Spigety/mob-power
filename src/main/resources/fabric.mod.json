@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mob_power",
+  "version": "${version}",
+  "name": "Mob Power",
+  "description": "A custom Fabric 1.20.1 mod for the Mob Power modpack.",
+  "authors": [
+    "Auste"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.auste.mobpower.MobPower"
+    ],
+    "client": [
+      "com.auste.mobpower.client.MobPowerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "geckolib": ">=4.8.3"
+  }
+}

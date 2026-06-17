@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MSM",
+    "SWS",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "item": "mob_power:mob_essence"
+    },
+    "S": {
+      "tag": "c:cobblestones"
+    },
+    "W": {
+      "item": "mob_power:wooden_containment_sphere"
+    }
+  },
+  "result": {
+    "item": "mob_power:stone_containment_sphere",
+    "count": 1
+  },
+  "show_notification": true
+}

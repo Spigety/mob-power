@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mob_power:wooden_containment_sphere",
+      "mob_power:stone_containment_sphere",
+      "mob_power:passive_wooden_containment_sphere",
+      "mob_power:passive_stone_containment_sphere",
+      "mob_power:hostile_wooden_containment_sphere",
+      "mob_power:hostile_stone_containment_sphere"
+    ]
+  }
+}

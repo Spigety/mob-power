@@ -1,0 +1,21 @@
+{
+  "item.mob_power.mob_essence": "Mob Essence",
+  "item.mob_power.passive_mob_essence": "Passive Mob Essence",
+  "item.mob_power.hostile_mob_essence": "Hostile Mob Essence",
+  "item.mob_power.wooden_containment_sphere": "Wooden Containment Sphere",
+  "item.mob_power.stone_containment_sphere": "Stone Containment Sphere",
+  "enchantment.mob_power.contained": "Contained",
+  "enchantment.mob_power.bound": "Bound",
+  "enchantment.mob_power.passive": "Passive",
+  "enchantment.mob_power.hostile": "Hostile",
+  "tooltip.mob_power.wooden_containment_sphere.containment_chance": "50% containment chance if passive creature is at 25% hp or less",
+  "tooltip.mob_power.stone_containment_sphere.containment_chance": "50% containment chance if passive creature is at 50% hp or less, 25% containment chance if aggressive creature is at 50% hp or less, 10% containment for neutral creatures at 50% or less",
+  "tooltip.mob_power.wooden_containment_sphere.released": "Contained mob is currently released",
+  "tooltip.mob_power.wooden_containment_sphere.heal_timer": "%s",
+  "tooltip.mob_power.wooden_containment_sphere.control_level": "Control level: %s",
+  "message.mob_power.not_enough_control_power": "Not enough remaining mob control power.",
+  "message.mob_power.bound_owner_only": "Only the bound player can use this sphere.",
+  "message.mob_power.mob_still_recovering": "That mob is still recovering.",
+  "message.mob_power.bound": "Sphere bound.",
+  "modmenu.descriptionTranslation.mob_power": "Adds custom mob-based powers."
+}
